@@ -1,0 +1,31 @@
+{
+  "has_precipitation": true,
+  "temperature": -0.2,
+  "downfall": 0.8,
+  "attributes": {},
+  "effects": {
+    "sky_color": 802142,
+    "fog_color": 1190778,
+    "water_color": 596090,
+    "water_fog_color": 395842,
+    "grass_color": 1320532,
+    "foliage_color": 992350
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:patch_grass_plain"
+    ]
+  ],
+  "creature_spawn_probability": 0.0,
+  "spawners": {}
+}

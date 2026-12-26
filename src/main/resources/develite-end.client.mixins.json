@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.deyxzazz.develite.end.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SkyRenderStateMixin",
+    "FogRendererMixin",
+    "WeatherEffectRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

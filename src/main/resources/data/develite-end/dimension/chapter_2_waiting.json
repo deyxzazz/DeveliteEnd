@@ -1,0 +1,11 @@
+{
+  "type": "develite-end:dorms_void",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "develite-end:void",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "develite-end:waiting_dorms"
+    }
+  }
+}

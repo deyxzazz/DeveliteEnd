@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "develite-end",
+	"version": "${version}",
+	"name": "Develite End",
+	"description": "Co-op psychological horror dimension mod (Chapter 1: Memory) for Fabric 26.3 with a shared stalker AI, whispers, fake error logs, and persistent dorm modules.",
+	"authors": [
+		{
+			"name": "deyxzazz",
+			"contact": {
+				"github": "https://github.com/deyxzazz/DeveliteEnd"
+			}
+		}
+	],
+	"contact": {
+		"homepage": "https://github.com/deyxzazz/develite-end",
+		"sources": "https://github.com/deyxzazz/develite-end"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/develite-end/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.deyxzazz.develite.end.DeveliteEnd"
+		],
+		"client": [
+			"com.deyxzazz.develite.end.client.DeveliteEndClient"
+		],
+		"fabric-datagen": [
+			"com.deyxzazz.develite.end.client.DeveliteEndDataGenerator"
+		]
+	},
+	"mixins": [
+		"develite-end.mixins.json",
+		{
+			"config": "develite-end.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
